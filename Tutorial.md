@@ -1,6 +1,4 @@
-# Tutorial for maps.iplabs.ink 
-
-## Introduction
+# Introduction
 
 maps.iplabs.ink is an advanced tool designed for generating Splatoon tournament map lists. The main purpose of this platform is to assist organizers in creating varied and high-quality map lists compatible with any tournament style. The creation of a map list on this platform is rather straightforward, involving the following steps:
 1. First, decide your map pool, which includes choosing which maps you would and would not like to be included in your list.
